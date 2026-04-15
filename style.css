@@ -1,0 +1,170 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  background: linear-gradient(to right, #0a0a0a, #111);
+  color: white;
+  padding-top: 80px;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  z-index: 1000;
+}
+
+nav h1 {
+  color: #00e6e6;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  position: relative;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 5px 0;
+  transition: 0.3s;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: #00e6e6;
+  transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+nav ul li a:hover {
+  color: #00e6e6;
+}
+/* SECTIONS (SCROLLABLE FULL SCREEN) */
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/* ALTERNATE BACKGROUND */
+
+/* HOME */
+#home {
+  text-align: center;
+  margin-top: 50px;
+}
+
+#home h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+#home span {
+  color: #00e6e6;
+}
+
+#home p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #00e6e6;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #00b3b3;
+}
+
+/* ABOUT */
+#about p {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* SKILLS */
+#skills ul {
+  margin-top: 10px;
+  line-height: 1.8;
+}
+
+/* PROJECT CARD */
+.project {
+  margin-top: 20px;
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.03);
+}
+
+.project a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #00e6e6;
+  text-decoration: none;
+}
+
+/* HEADINGS */
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+/* SMOOTH SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+#contact a {
+  color: #00e6e6;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 5px;
+}
+.container-box {
+  background-color: #1a1a1a;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+#skills ul {
+  padding-left: 20px;
+}
+#contact {
+  text-align: center;
+}
+.container-box h2 {
+  margin-bottom: 15px;
+  color: #00e6e6;
+}
